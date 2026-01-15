@@ -1,0 +1,15 @@
+SAMPLE PREDICTION
+
+Prediction: Churn
+Prediction Probability: [[0.21 0.79]]
+
+
+Future Improvements
+
+Hyperparameter tuning
+
+Model deployment using Streamlit / Flask
+
+Feature importance visualization
+
+Real-time API integration
